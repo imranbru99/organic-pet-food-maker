@@ -249,5 +249,7 @@ Staff: production-facing updates."],
                 ]
             );
         }
+
+        $this->call(BusinessOpsSeeder::class);
     }
 }
